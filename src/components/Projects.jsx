@@ -9,6 +9,13 @@ const Projects = () => {
 
   const projects = [
     {
+      title: t("proj.examinus.title"),
+      description: t("proj.examinus.description"),
+      tech: ["React Native", "Expo", ".NET", "Azure", "Amplitude", "Vercel"],
+      link: "https://www.examinus.com.br",
+      image: "/projects/examinus-screenshot.jpg",
+    },
+    {
       title: t("proj.mag.title"),
       description: t("proj.mag.description"),
       tech: ["JavaScript", "Vite", "GSAP", "Neon", "Vercel Functions", "CSS3"],

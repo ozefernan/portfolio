@@ -108,6 +108,8 @@ const translations = {
     'exp.santander.description': 'Manutenção e evolução do programa COBOL/JCL que lança débitos e créditos nas contas correntes do mainframe do Santander Brasil, banco com mais de 26 milhões de clientes ativos. Releases em janelas de madrugada, validadas com testes em caixas eletrônicos nos fins de semana.',
 
     // Projects
+    'proj.examinus.title': 'Examinus',
+    'proj.examinus.description': 'App para iOS e Android do qual sou cofundador, que simplifica resultados de exames laboratoriais a partir de uma foto ou PDF. Desenvolvido de ponta a ponta, com app em React Native, backend em .NET no Azure e landing page na Vercel. Mais de 2.000 downloads e cerca de 1.500 usuários ativos.',
     'proj.mag.title': 'MAG Zona Sul',
     'proj.mag.description': 'Site do MAG, ministério de adolescentes e jovens que lidero na minha igreja. Reúne agenda, galeria de fotos dos eventos e o MAG Hub, uma área com login para planos de leitura bíblica, cadernos de estudo e agenda devocional.',
     'proj.toolkit.title': 'Toolkit Dev',
@@ -231,6 +233,8 @@ const translations = {
     'exp.santander.description': 'Maintained and evolved the COBOL/JCL program that posts debits and credits to Santander Brasil\'s mainframe checking accounts, a bank serving 26M+ active customers. Shipped releases in overnight deployment windows and validated them through weekend ATM testing.',
 
     // Projects
+    'proj.examinus.title': 'Examinus',
+    'proj.examinus.description': 'iOS and Android app I co-founded that turns lab test results into plain language from a photo or PDF. Built end to end with a React Native app, a .NET backend on Azure and a landing page on Vercel. 2,000+ downloads and ~1,500 active users.',
     'proj.mag.title': 'MAG Zona Sul',
     'proj.mag.description': 'Website for MAG, the youth ministry I lead at my church. It brings together the event schedule, photo galleries and MAG Hub, a signed-in area with Bible reading plans, study notebooks and a devotional planner.',
     'proj.toolkit.title': 'Toolkit Dev',
