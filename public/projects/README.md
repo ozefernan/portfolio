@@ -6,7 +6,7 @@ Esta pasta contém as imagens de prévia dos projetos exibidos no portfólio.
 
 Atualmente, existem placeholders SVG para cada projeto:
 - `itau-screenshot.svg` - Placeholder para o projeto Itaú
-- `cox-screenshot.svg` - Placeholder para o projeto Cox Automation
+- `cox-screenshot.svg` - Placeholder para o projeto Cox Automotive
 - `santander-screenshot.svg` - Placeholder para o projeto Santander
 
 ## Como Adicionar Screenshots Reais
@@ -64,7 +64,7 @@ image: "/projects/itau-screenshot.png",
 
 ## Projetos com Links Públicos
 
-### Cox Automation (DealerTrack)
+### Cox Automotive (DealerTrack)
 - **Link:** https://www.dealertrack.com.br/#/home
 - **Screenshot:** Tire um print da homepage ou dashboard principal
 - Clicável no portfólio ✓

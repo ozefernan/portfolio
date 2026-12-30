@@ -9,6 +9,13 @@ const Projects = () => {
 
   const projects = [
     {
+      title: t("proj.mag.title"),
+      description: t("proj.mag.description"),
+      tech: ["JavaScript", "Vite", "GSAP", "Neon", "Vercel Functions", "CSS3"],
+      link: "https://www.magzs.com.br",
+      image: "/projects/mag-screenshot.jpg",
+    },
+    {
       title: t("proj.timetracker.title"),
       description: t("proj.timetracker.description"),
       tech: ["JavaScript", "Node.js", "Express", "SQLite", "HTML5", "CSS3"],

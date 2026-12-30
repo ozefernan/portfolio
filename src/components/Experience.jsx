@@ -15,9 +15,11 @@ const Experience = () => {
       description: t("exp.nubank.description"),
       logo: "/logos/nubank.png",
       tech: [
-        "React",
-        "TypeScript",
-        "AI/GenAI",
+        "Clojure",
+        "BDC",
+        "Server-Driven UI",
+        "Rive",
+        "Design System",
       ],
     },
     {

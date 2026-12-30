@@ -18,7 +18,8 @@ const Skills = () => {
         "Angular",
         "TypeScript",
         "Tailwind CSS",
-        "Framer Motion"
+        "Framer Motion",
+        "Rive"
       ],
     },
     {
@@ -42,6 +43,7 @@ const Skills = () => {
         </svg>
       ),
       skills: [
+        "Clojure",
         "Node.js",
         "Express",
         "PostgreSQL",

@@ -193,7 +193,7 @@ const Hero = ({ onStarWarsClick, showMatrix, setShowMatrix }) => {
           transition={{ duration: 0.6, delay: 1.0 }}
         >
           <a
-            href="https://github.com/ozzyfernan"
+            href="https://github.com/ozefernan"
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-400 hover:text-slate-200 transition-colors duration-300"

@@ -1,357 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oséas Silva Fernandes - Resume</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
-            line-height: 1.6;
-            color: #000000;
-            background: white;
-            padding: 40px;
-            max-width: 850px;
-            margin: 0 auto;
-        }
-
-        .dev-notice {
-            background: #fff3cd;
-            border: 2px solid #ffc107;
-            border-radius: 8px;
-            padding: 15px 20px;
-            text-align: center;
-            font-size: 16px;
-            font-weight: 700;
-            color: #856404;
-            margin-bottom: 30px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .header {
-            text-align: center;
-            margin-bottom: 25px;
-            padding-bottom: 15px;
-            border-bottom: 2px solid #000000;
-        }
-
-        .header h1 {
-            font-size: 34px;
-            color: #000000;
-            margin-bottom: 6px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
-
-        .header .title {
-            font-size: 16px;
-            color: #333333;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 4px;
-            font-size: 12px;
-            color: #333333;
-        }
-
-        .contact-info span {
-            display: block;
-            line-height: 1.5;
-        }
-
-        .section {
-            margin-bottom: 22px;
-            page-break-inside: avoid;
-        }
-
-        .section-title {
-            font-size: 18px;
-            color: #000000;
-            font-weight: 700;
-            margin-bottom: 12px;
-            padding-bottom: 5px;
-            border-bottom: 1.5px solid #000000;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-        }
-
-        .summary {
-            font-size: 13px;
-            line-height: 1.7;
-            color: #1a1a1a;
-            text-align: justify;
-        }
-
-        .job {
-            margin-bottom: 18px;
-            page-break-inside: avoid;
-        }
-
-        .job-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 4px;
-        }
-
-        .job-title {
-            font-size: 15px;
-            font-weight: 700;
-            color: #000000;
-        }
-
-        .job-date {
-            font-size: 12px;
-            color: #4a4a4a;
-            font-style: italic;
-        }
-
-        .company {
-            font-size: 14px;
-            color: #1a1a1a;
-            font-weight: 600;
-            margin-bottom: 8px;
-        }
-
-        .job-description {
-            margin-left: 0;
-            padding-left: 0;
-        }
-
-        .job-description li {
-            font-size: 12.5px;
-            line-height: 1.6;
-            margin-bottom: 6px;
-            margin-left: 18px;
-            color: #1a1a1a;
-        }
-
-        .technologies {
-            margin-top: 8px;
-            font-size: 11.5px;
-            color: #333333;
-        }
-
-        .technologies strong {
-            color: #000000;
-            font-weight: 600;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-            font-size: 12.5px;
-        }
-
-        .skill-category {
-            margin-bottom: 8px;
-        }
-
-        .skill-category strong {
-            color: #000000;
-            display: block;
-            margin-bottom: 4px;
-            font-weight: 600;
-        }
-
-        .skill-category span {
-            color: #1a1a1a;
-            line-height: 1.5;
-        }
-
-        .education-item {
-            margin-bottom: 12px;
-        }
-
-        .education-item .degree {
-            font-size: 14px;
-            font-weight: 700;
-            color: #000000;
-        }
-
-        .education-item .school {
-            font-size: 13px;
-            color: #1a1a1a;
-            font-weight: 600;
-        }
-
-        .education-item .date {
-            font-size: 12px;
-            color: #4a4a4a;
-            font-style: italic;
-        }
-
-        .languages {
-            display: flex;
-            gap: 30px;
-            font-size: 13px;
-        }
-
-        .languages div {
-            display: flex;
-            gap: 8px;
-        }
-
-        .languages strong {
-            color: #000000;
-            font-weight: 600;
-        }
-
-        .languages span {
-            color: #1a1a1a;
-        }
-
-        @media print {
-            body {
-                padding: 20px;
-            }
-
-            .dev-notice {
-                display: none;
-            }
-
-            .section {
-                page-break-inside: avoid;
-            }
-
-            @page {
-                margin: 0.5in;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oséas Silva Fernandes - Resume</title>
+<!-- Fonte do public/resume.pdf. Para gerar de novo: imprimir em PDF, tamanho Letter, sem cabeçalho e rodapé. -->
+<style>
+  @page { size: Letter; margin: 0.42in 0.6in; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font: 10pt/1.24 Arial, 'Liberation Sans', sans-serif; color: #1a1a1a; }
+  @media screen { body { max-width: 7.2in; margin: 0.5in auto; } }
+  a { color: #1f3a5f; text-decoration: none; }
+  h1 { font-size: 19pt; line-height: 1.2; color: #1f3a5f; }
+  h2 { font-size: 11pt; color: #1f3a5f; border-bottom: 1px solid #1f3a5f; margin: 7pt 0 3pt; padding-bottom: 1pt; }
+  .job { display: flex; justify-content: space-between; gap: 12pt; margin-top: 4pt; }
+  .job span:last-child { white-space: nowrap; }
+  ul { padding-left: 13pt; margin-top: 1pt; }
+  li { margin-top: 1pt; }
+</style>
 </head>
 <body>
-    <div class="dev-notice">
-        🚧 Site em desenvolvimento 🚧
-    </div>
+<h1>Oséas Silva Fernandes</h1>
+<p><b>Software Engineer</b> · São Paulo, Brazil · Open to relocation · <a href="https://oseasfernandes.com">oseasfernandes.com</a></p>
+<p>oseasfernandes15@gmail.com · oseas.fernandes@icloud.com · <a href="https://linkedin.com/in/oseasfernandes">linkedin.com/in/oseasfernandes</a> · <a href="https://github.com/ozefernan">github.com/ozefernan</a></p>
 
-    <div class="header">
-        <h1>OSÉAS SILVA FERNANDES</h1>
-        <div class="title">Mid-Level Software Engineer</div>
-        <div class="contact-info">
-            <span>Vila Independência, São Paulo, SP</span>
-            <span>oseas.fernandes@icloud.com</span>
-            <span>(11) 96767-2536</span>
-            <span>linkedin.com/in/oseasfernandes</span>
-            <span>github.com/ozefernan</span>
-        </div>
-    </div>
+<h2>Summary</h2>
+<p>Software Engineer with 7+ years building financial products at Nubank, Itaú and Santander. Frontend specialist in TypeScript, React and Angular, now building Nubank's US app with Clojure and server-driven UI.</p>
 
-    <div class="section">
-        <h2 class="section-title">Professional Summary</h2>
-        <p class="summary">
-            Mid-Level Software Engineer with 6+ years of experience in software development, specializing in modern frontend technologies and cloud architectures. Proven track record of delivering scalable solutions across banking and automation sectors, with expertise in Angular, React, and microservices architecture. Strong background in legacy system modernization and cross-functional team collaboration.
-        </p>
-    </div>
+<h2>Experience</h2>
+<div class="job"><span><b>Software Engineer · Nubank</b> · São Paulo, Brazil (Hybrid)</span><span>Jan 2026 – Present</span></div>
+<ul>
+<li>Built the card transactions screen and the cashback experience of Nubank's new US app, launched in September 2026 with a no-fee card offering 1.5% unlimited cashback</li>
+<li>Develop server-driven UI with Clojure and BDC (Backend-Driven Content), Nubank's platform for shipping and updating app screens without new app releases</li>
+<li>On the first Nubank team to ship Rive animations in an app flow, working with the Global Credit Card and Design &amp; Research teams</li>
+<li>Contributed components to Nubank's design system and shipped polish improvements across app flows</li>
+<li>Use AI coding tools daily, from writing code to generating tests</li>
+</ul>
+<div class="job"><span><b>Software Engineer · Itaú Unibanco</b> · São Paulo, Brazil</span><span>Apr 2023 – Oct 2025</span></div>
+<ul>
+<li>Led the visual and UX modernization of Itaú's corporate insurance after-sales platform across all digital channels, streamlining service-request journeys for thousands of corporate clients</li>
+<li>Expanded the platform's microfrontend architecture on AWS (S3, CloudFront, Lambda) with new, independently deployable modules</li>
+<li>Built Angular apps with TypeScript, RxJS and NgRx, keeping unit test coverage above 80% with Jest</li>
+<li>Introduced Cypress end-to-end tests into pre-release checks, catching critical bugs before deploy</li>
+<li>Shaped frontend architecture decisions, reviewed code and supported other teams on frontend challenges</li>
+</ul>
+<div class="job"><span><b>Software Engineer · Cox Automotive</b> (Dealertrack Brazil) · São Paulo, Brazil (Remote)</span><span>Apr 2020 – Apr 2023</span></div>
+<ul>
+<li>Built the React (Hooks, Redux) and TypeScript frontend of Dealertrack Brazil, Cox Automotive's platform connecting car buyers, dealerships and the banks that finance vehicle purchases</li>
+<li>Consolidated the product's feature-split repositories into a Lerna monorepo, speeding up builds and enabling shared code across features</li>
+<li>Integrated Cox's vehicle valuation data (Molicar, covering 27,000+ makes and models), lender APIs and CMS platforms into the dealer financing flow</li>
+<li>Mentored 2 junior developers through code reviews and pairing, in English with international engineers</li>
+</ul>
+<div class="job"><span><b>Junior Software Engineer (intern in 2018) · Santander Tecnologia</b> · São Paulo, Brazil</span><span>Jan 2018 – Apr 2020</span></div>
+<ul>
+<li>Maintained and evolved the core COBOL/JCL program that posts debits and credits to Santander Brasil's mainframe checking accounts, a bank serving 26M+ active customers</li>
+<li>Shipped releases in overnight deployment windows and validated them through weekend ATM testing</li>
+</ul>
 
-    <div class="section">
-        <h2 class="section-title">Professional Experience</h2>
+<h2>Projects</h2>
+<div class="job"><span><b>Co-founder &amp; Engineer · Examinus</b> (mobile app, iOS and Android)</span><span>2024 – Present</span></div>
+<ul>
+<li>Built and shipped the app end to end with React Native (Expo), a .NET backend on Azure and a landing page on Vercel, reaching 2,000+ downloads and ~1,500 active users across iOS and Android</li>
+<li>Unified product analytics across iOS, Android and web with Amplitude and ran A/B tests</li>
+</ul>
 
-        <div class="job">
-            <div class="job-header">
-                <div class="job-title">Mid-Level Software Engineer</div>
-                <div class="job-date">April 2023 - Present</div>
-            </div>
-            <div class="company">Itaú Unibanco | São Paulo, Brazil</div>
-            <ul class="job-description">
-                <li>Lead the modernization of corporate insurance after-sales platform, improving system performance and user experience across all Itaú digital channels</li>
-                <li>Develop and maintain frontend applications using Angular, TypeScript, and RxJS with NgRx for state management, ensuring code quality through comprehensive Jest unit tests</li>
-                <li>Implement end-to-end testing automation using Cypress, reducing QA time by identifying critical bugs early in the development cycle</li>
-                <li>Design and deploy microfrontend architecture solutions integrated with AWS cloud services, enhancing scalability and deployment efficiency</li>
-                <li>Collaborate with product managers and UX designers to translate business requirements into technical solutions for corporate clients</li>
-            </ul>
-            <div class="technologies"><strong>Key Technologies:</strong> Angular, TypeScript, RxJS, NgRx, Jest, Cypress, Microfrontend Architecture, AWS</div>
-        </div>
+<h2>Skills</h2>
+<ul>
+<li><b>Languages:</b> TypeScript, JavaScript, Clojure, COBOL</li>
+<li><b>Frontend &amp; Mobile:</b> React, React Native (Expo), Angular, Redux, NgRx, RxJS, Tailwind CSS</li>
+<li><b>Architecture &amp; Cloud:</b> Microfrontends, Backend for Frontend (BFF), AWS (S3, CloudFront, Lambda), Azure</li>
+<li><b>Testing &amp; Tools:</b> Jest, React Testing Library, Cypress, Git, GitHub Actions, Docker, AI-assisted development</li>
+<li><b>Languages (spoken):</b> Portuguese (native), English (B1–B2)</li>
+</ul>
 
-        <div class="job">
-            <div class="job-header">
-                <div class="job-title">Mid-Level Software Engineer</div>
-                <div class="job-date">April 2020 - April 2023</div>
-            </div>
-            <div class="company">Cox Automation Inc. | Remote (Canada)</div>
-            <ul class="job-description">
-                <li>Collaborated with cross-functional teams including designers, product managers, and stakeholders to deliver high-quality features on schedule</li>
-                <li>Developed modern, performant, and maintainable applications using JavaScript, TypeScript, and React (Hooks and Redux) across multiple platforms</li>
-                <li>Architected and maintained modular monorepo infrastructure using Lerna, streamlining development workflow and code sharing across projects</li>
-                <li>Integrated various content management systems and third-party APIs to enhance product functionality</li>
-                <li>Participated in code reviews and mentored junior developers on best practices and coding standards</li>
-            </ul>
-            <div class="technologies"><strong>Key Technologies:</strong> React, TypeScript, JavaScript, Redux, Lerna, Monorepo Architecture, CMS Integration</div>
-        </div>
-
-        <div class="job">
-            <div class="job-header">
-                <div class="job-title">Junior Software Engineer</div>
-                <div class="job-date">January 2018 - April 2020</div>
-            </div>
-            <div class="company">Santander Tecnologia | São Paulo, Brazil</div>
-            <ul class="job-description">
-                <li>Maintained and developed new features for critical banking transaction systems handling account debits and credits</li>
-                <li>Programmed in COBOL and JCL for mainframe batch processing, ensuring high reliability and data integrity</li>
-                <li>Troubleshot and resolved production issues in legacy banking systems, minimizing downtime and service disruptions</li>
-                <li>Collaborated with senior engineers to understand complex business logic and banking operations</li>
-            </ul>
-            <div class="technologies"><strong>Key Technologies:</strong> COBOL, JCL, Batch Processing, Mainframe Systems</div>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <strong>Frontend Development:</strong>
-                <span>React.js (Hooks, Context API, Router), Angular, JavaScript, TypeScript, ES6+, HTML5, CSS3, Responsive Design</span>
-            </div>
-            <div class="skill-category">
-                <strong>State Management & Testing:</strong>
-                <span>Redux, NgRx, RxJS, Jest, Cypress, React Testing Library, Unit & E2E Testing</span>
-            </div>
-            <div class="skill-category">
-                <strong>Styling & UI:</strong>
-                <span>Styled-components, CSS Modules, Tailwind CSS, shadcn/ui, SASS/SCSS</span>
-            </div>
-            <div class="skill-category">
-                <strong>Tools & DevOps:</strong>
-                <span>Git, Webpack, Vite, Docker, CI/CD (GitHub Actions, Jenkins), npm, Datadog, Google Analytics</span>
-            </div>
-            <div class="skill-category">
-                <strong>Architecture & Cloud:</strong>
-                <span>Microfrontend (MFE), BFF, Atomic Design, AWS (S3, CloudFront, Lambda), RESTful APIs, Axios, Performance Optimization</span>
-            </div>
-            <div class="skill-category">
-                <strong>Backend & Databases:</strong>
-                <span>Node.js, MongoDB, COBOL, JCL, Mainframe Systems</span>
-            </div>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2 class="section-title">Education</h2>
-        <div class="education-item">
-            <div class="degree">Bachelor's Degree in Information Systems</div>
-            <div class="school">Faculdade Impacta de Tecnologia</div>
-            <div class="date">2017 - 2020 | São Paulo, Brazil</div>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2 class="section-title">Languages</h2>
-        <div class="languages">
-            <div><strong>Portuguese:</strong> <span>Native</span></div>
-            <div><strong>English:</strong> <span>Intermediate (B1/B2)</span></div>
-        </div>
-    </div>
+<h2>Education</h2>
+<p><b>B.S. in Information Systems</b> · Faculdade Impacta de Tecnologia · São Paulo, Brazil · 2017 – 2020</p>
 </body>
 </html>
